@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #faf9f6;
+  --ink: #1c1917;
+  --muted: #78716c;
+  --card: #ffffff;
+  --line: #e7e5e4;
+  --indigo: #3d4f8f;
+  --teal: #0f766e;
+  --amber: #b45309;
+  --coral: #c2410c;
+  --violet: #6d28d9;
+  --shadow: 0 10px 30px rgba(28, 25, 23, 0.06);
+  font-family: "Noto Sans SC", "PingFang SC", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  min-height: 100%;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(180, 83, 9, 0.06), transparent 50%),
+    radial-gradient(900px 400px at 100% 0%, rgba(61, 79, 143, 0.06), transparent 46%),
+    var(--paper);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.serif {
+  font-family: "Noto Serif SC", "Songti SC", serif;
+}
+
+.display {
+  font-family: Fraunces, "Noto Serif SC", serif;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: #d6d3d1;
+  border-radius: 99px;
+}
+
+.block-character {
+  border-color: #c7d2fe;
+  background: linear-gradient(180deg, #ffffff, #f5f7ff);
+}
+
+.block-story {
+  border-color: #f3d7a3;
+  background: linear-gradient(180deg, #ffffff, #fff8eb);
+}
+
+.block-beat {
+  border-color: #f0c2b0;
+  background: linear-gradient(180deg, #ffffff, #fff4ef);
+}
+
+.block-foreshadow {
+  border-color: #ddd0f7;
+  background: linear-gradient(180deg, #ffffff, #f7f3ff);
+}
+
+.caret::after {
+  content: "▍";
+  margin-left: 1px;
+  color: var(--coral);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
